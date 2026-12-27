@@ -1,0 +1,8 @@
+Partition,Train,Validation,Test,Test sources,Shared sources,Shared MD5
+MOSI official,1284,229,686,31,0,0
+MOSEI official (audit),16326,1871,4659,676,0,3
+MOSEI source quarantine,16321,1871,4659,676,0,0
+CH-SIMS official (audit),1368,456,457,59,59,0
+CH-SIMS transfer,1368,456,577,83,0,0
+MELD official (audit),9989,1109,2610,143,142,3
+MELD episode-disjoint,8141,2588,2977,38,0,0
